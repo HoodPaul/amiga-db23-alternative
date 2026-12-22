@@ -1,0 +1,68 @@
+{
+  "A1-Trial-Lower": {
+    "step_valid": true,
+    "size": [
+      19.23,
+      17.1,
+      18.55
+    ],
+    "triangles": 1164,
+    "closed_connected": true,
+    "mesh_mm3": 2898.1004
+  },
+  "A2-Trial-Keeper": {
+    "step_valid": true,
+    "size": [
+      14.63,
+      4.2,
+      2.4
+    ],
+    "triangles": 960,
+    "closed_connected": true,
+    "mesh_mm3": 118.2478
+  },
+  "A3-Trial-Upper": {
+    "step_valid": true,
+    "size": [
+      19.23,
+      17.1,
+      18.55
+    ],
+    "triangles": 644,
+    "closed_connected": true,
+    "mesh_mm3": 3087.2024
+  },
+  "B1-Full-Lower": {
+    "step_valid": true,
+    "size": [
+      53.7,
+      17.1,
+      18.55
+    ],
+    "triangles": 3692,
+    "closed_connected": true,
+    "mesh_mm3": 6626.7938
+  },
+  "B2-Full-Keeper": {
+    "step_valid": true,
+    "size": [
+      49.1,
+      4.2,
+      2.4
+    ],
+    "triangles": 980,
+    "closed_connected": true,
+    "mesh_mm3": 437.1761
+  },
+  "B3-Full-Upper": {
+    "step_valid": true,
+    "size": [
+      53.7,
+      17.1,
+      18.55
+    ],
+    "triangles": 876,
+    "closed_connected": true,
+    "mesh_mm3": 7935.687
+  }
+}

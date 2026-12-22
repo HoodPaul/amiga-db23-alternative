@@ -1,0 +1,362 @@
+{
+  "profile": "Bambu Studio 02.09.02.65 / A1 / 0.4 mm / Generic PETG / Textured PEI / 0.08 High Quality / 4 walls / 15% infill / no support",
+  "parts": {
+    "00-Test-end": {
+      "estimated_seconds": 1951,
+      "estimated_grams": 1.6,
+      "triangles": 11184,
+      "warning_message": ""
+    },
+    "01-One-piece-rear-nuts": {
+      "estimated_seconds": 2844,
+      "estimated_grams": 4.44,
+      "triangles": 49276,
+      "warning_message": ""
+    },
+    "02-One-piece-inserts": {
+      "estimated_seconds": 2782,
+      "estimated_grams": 4.56,
+      "triangles": 49140,
+      "warning_message": ""
+    },
+    "03-Tail-gauge": {
+      "estimated_seconds": 745,
+      "estimated_grams": 0.96,
+      "triangles": 17236,
+      "warning_message": ""
+    },
+    "04-Socket-fit-gauge": {
+      "estimated_seconds": 432,
+      "estimated_grams": 0.71,
+      "triangles": 3232,
+      "warning_message": ""
+    },
+    "05-Insert-test": {
+      "estimated_seconds": 1999,
+      "estimated_grams": 1.64,
+      "triangles": 11116,
+      "warning_message": ""
+    },
+    "06-Drill-sample": {
+      "estimated_seconds": 362,
+      "estimated_grams": 0.29,
+      "triangles": 10512,
+      "warning_message": ""
+    }
+  },
+  "inspection": "Part number then layer height from bed (mm) then Y from flange front (mm). Counts of dividers with an extrusion path at that section. Upper row has 11 between 12 holes, lower row has 10 between 11. No stress test.",
+  "divider_path_counts": {
+    "01": {
+      "4.76": {
+        "6.55": 11,
+        "8.95": 11,
+        "9.86": 11
+      },
+      "4.84": {
+        "6.55": 11,
+        "8.95": 11,
+        "9.86": 11
+      },
+      "4.92": {
+        "6.55": 11,
+        "8.95": 11,
+        "9.86": 11
+      },
+      "7.64": {
+        "6.55": 10,
+        "8.95": 10,
+        "9.86": 10
+      },
+      "7.72": {
+        "6.55": 10,
+        "8.95": 10,
+        "9.86": 10
+      },
+      "7.8": {
+        "6.55": 10,
+        "8.95": 10,
+        "9.86": 10
+      }
+    },
+    "02": {
+      "4.76": {
+        "6.55": 11,
+        "8.95": 11,
+        "9.86": 11
+      },
+      "4.84": {
+        "6.55": 11,
+        "8.95": 11,
+        "9.86": 11
+      },
+      "4.92": {
+        "6.55": 11,
+        "8.95": 11,
+        "9.86": 11
+      },
+      "7.64": {
+        "6.55": 10,
+        "8.95": 10,
+        "9.86": 10
+      },
+      "7.72": {
+        "6.55": 10,
+        "8.95": 10,
+        "9.86": 10
+      },
+      "7.8": {
+        "6.55": 10,
+        "8.95": 10,
+        "9.86": 10
+      }
+    }
+  },
+  "entrance_inspection": "Sampled extrusion paths above and below each row centre on both full prints and sample 06. paths_indented counts local recesses in the toolpaths. Actual print dimensions require physical confirmation.",
+  "entrance_counts": {
+    "01": {
+      "3.64": {
+        "row_count": 12,
+        "side": "above",
+        "paths_indented": 12
+      },
+      "3.72": {
+        "row_count": 12,
+        "side": "above",
+        "paths_indented": 12
+      },
+      "6.04": {
+        "row_count": 12,
+        "side": "below",
+        "paths_indented": 12
+      },
+      "6.52": {
+        "row_count": 11,
+        "side": "above",
+        "paths_indented": 11
+      },
+      "8.92": {
+        "row_count": 11,
+        "side": "below",
+        "paths_indented": 11
+      }
+    },
+    "02": {
+      "3.64": {
+        "row_count": 12,
+        "side": "above",
+        "paths_indented": 12
+      },
+      "3.72": {
+        "row_count": 12,
+        "side": "above",
+        "paths_indented": 12
+      },
+      "6.04": {
+        "row_count": 12,
+        "side": "below",
+        "paths_indented": 12
+      },
+      "6.52": {
+        "row_count": 11,
+        "side": "above",
+        "paths_indented": 11
+      },
+      "8.92": {
+        "row_count": 11,
+        "side": "below",
+        "paths_indented": 11
+      }
+    },
+    "06": {
+      "0.84": {
+        "row_count": 4,
+        "side": "above",
+        "paths_indented": 4
+      },
+      "0.92": {
+        "row_count": 4,
+        "side": "above",
+        "paths_indented": 4
+      },
+      "3.24": {
+        "row_count": 4,
+        "side": "below",
+        "paths_indented": 4
+      },
+      "3.72": {
+        "row_count": 3,
+        "side": "above",
+        "paths_indented": 3
+      },
+      "6.04": {
+        "row_count": 3,
+        "side": "below",
+        "paths_indented": 3
+      },
+      "6.12": {
+        "row_count": 3,
+        "side": "below",
+        "paths_indented": 3
+      }
+    }
+  },
+  "reinforcement_path_samples_mm": {
+    "01": [
+      {
+        "height_above_board": 1.62,
+        "wall_paths_x_abs": [
+          18.292,
+          18.292
+        ],
+        "wall_x_abs_CAD": 18.0817,
+        "internal_web_rear_paths_Y": [
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801
+        ],
+        "end_fill_rear_paths_Y": [
+          12.39,
+          12.3899
+        ]
+      },
+      {
+        "height_above_board": 2.02,
+        "wall_paths_x_abs": [
+          18.361,
+          18.361
+        ],
+        "wall_x_abs_CAD": 18.1513,
+        "internal_web_rear_paths_Y": [
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944
+        ],
+        "end_fill_rear_paths_Y": [
+          12.39,
+          12.39
+        ]
+      },
+      {
+        "height_above_board": 4.02,
+        "wall_paths_x_abs": [
+          18.709,
+          18.709
+        ],
+        "wall_x_abs_CAD": 18.4991,
+        "end_fill_rear_paths_Y": [
+          12.39,
+          12.3899
+        ]
+      },
+      {
+        "height_above_board": 8.02,
+        "wall_paths_x_abs": [
+          19.405,
+          19.405
+        ],
+        "wall_x_abs_CAD": 19.1948
+      },
+      {
+        "height_above_board": 10.5,
+        "wall_paths_x_abs": [
+          19.836,
+          19.836
+        ],
+        "wall_x_abs_CAD": 19.6261
+      }
+    ],
+    "02": [
+      {
+        "height_above_board": 1.62,
+        "wall_paths_x_abs": [
+          18.292,
+          18.292
+        ],
+        "wall_x_abs_CAD": 18.0817,
+        "internal_web_rear_paths_Y": [
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801,
+          9.801
+        ],
+        "end_fill_rear_paths_Y": [
+          12.39,
+          12.3899
+        ]
+      },
+      {
+        "height_above_board": 2.02,
+        "wall_paths_x_abs": [
+          18.361,
+          18.361
+        ],
+        "wall_x_abs_CAD": 18.1513,
+        "internal_web_rear_paths_Y": [
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944,
+          9.944
+        ],
+        "end_fill_rear_paths_Y": [
+          12.39,
+          12.3899
+        ]
+      },
+      {
+        "height_above_board": 4.02,
+        "wall_paths_x_abs": [
+          18.709,
+          18.709
+        ],
+        "wall_x_abs_CAD": 18.4991,
+        "end_fill_rear_paths_Y": [
+          12.39,
+          12.3899
+        ]
+      },
+      {
+        "height_above_board": 8.02,
+        "wall_paths_x_abs": [
+          19.405,
+          19.405
+        ],
+        "wall_x_abs_CAD": 19.1948
+      },
+      {
+        "height_above_board": 10.5,
+        "wall_paths_x_abs": [
+          19.836,
+          19.836
+        ],
+        "wall_x_abs_CAD": 19.6261
+      }
+    ]
+  },
+  "reinforcement_notes": "Extrusion centreline positions from the sliced file, including the new divider edges and rear end supports. Wall path is approximately half a bead width inside the plastic at Y1.50. CAD coordinates in installed orientation."
+}

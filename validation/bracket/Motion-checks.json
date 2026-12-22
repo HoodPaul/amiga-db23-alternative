@@ -1,0 +1,79 @@
+{
+  "lower": {
+    "axes_X": [
+      -13.85,
+      -11.08,
+      -8.31,
+      -5.54,
+      -2.77,
+      0.0,
+      2.77,
+      5.54,
+      8.31,
+      11.08,
+      13.85
+    ],
+    "step_deg": 0.25,
+    "poses": 581,
+    "sampled_points_per_profile": 284886,
+    "arc_step_rad_max": 0.02,
+    "straight_step_mm_max": 0.02,
+    "nominal_wire_diameter": 0.6,
+    "trial_length_from_cup_tip_mm": 10.12419,
+    "min_nominal_profile_gap": 0.3,
+    "min_side_gap": 0.32,
+    "min_centreline_distance_to_verified_inner_sweep": 0.42,
+    "min_turn_centreline_to_closed_cup": 0.4,
+    "tail_target_from_back_of_flange": 7.43,
+    "tail_tip_z": -3.2,
+    "min_exit_tangent_height_in_motion": 0.71618
+  },
+  "upper": {
+    "axes_X": [
+      -15.235,
+      -12.465,
+      -9.695,
+      -6.925,
+      -4.155,
+      -1.385,
+      1.385,
+      4.155,
+      6.925,
+      9.695,
+      12.465,
+      15.235
+    ],
+    "step_deg": 0.25,
+    "poses": 361,
+    "sampled_points_per_profile": 207589,
+    "arc_step_rad_max": 0.02,
+    "straight_step_mm_max": 0.02,
+    "nominal_wire_diameter": 0.6,
+    "trial_length_from_cup_tip_mm": 12.2108,
+    "min_nominal_profile_gap": 0.3,
+    "min_side_gap": 0.32,
+    "min_centreline_distance_to_verified_inner_sweep": 0.42,
+    "min_turn_centreline_to_closed_cup": 0.77,
+    "tail_target_from_back_of_flange": 10.27,
+    "tail_tip_z": -3.2
+  },
+  "negative_control": {
+    "01": {
+      "primary_only_deg": 145,
+      "blocked_positions": 11,
+      "example_YZ": [
+        6.915415588618814,
+        0.7644695463396474
+      ]
+    },
+    "02": {
+      "primary_only_deg": 145,
+      "blocked_positions": 11,
+      "example_YZ": [
+        6.915415588618814,
+        0.7644695463396474
+      ]
+    }
+  },
+  "scope": "Common 2D profile, applied at each X via the enclosing CAD motion spaces in Fit-checks.json. Off board. Nominal bare lead and solder confined inside the cup. Does not simulate tooling, bend stiffness, forming load or springback."
+}
