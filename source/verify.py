@@ -1,8 +1,8 @@
-"""Recheck D1.7 geometry in the output folder. Requires direct.py and CadQuery."""
+"""Recheck D1.8 geometry in the output folder. Requires direct.py and CadQuery."""
 from direct import *
 import math
 from itertools import combinations
-folder=Path(sys.argv[1] if len(sys.argv)>1 else 'DB23-D1.7')
+folder=Path(sys.argv[1] if len(sys.argv)>1 else 'DB23-D1.8')
 def read(id): return cq.importers.importStep(str(next((folder/'CAD').glob(id+'-*.step')))).val()
 START=T+BODY+.30
 OPEN_LEN=2.10        # trial open half, from tip towards rear face of flange
@@ -170,7 +170,7 @@ def test():
             ramp_z=EXIT+(R+G)*SA+(8.66-Y1-R+(R+G)*CA)*CA/SA
             assert s.isInside((x,8.66,ramp_z+.05)) and not s.isInside((x,8.66,ramp_z-.05))
         for x in xs(10):assert s.isInside((x,9.30,1.87))
-        for x in xs(11):assert s.isInside((x,REAR-.06,U-.75))
+        for x in xs(11):assert s.isInside((x,HIGH_BACK-.06,U-.75))
         # Central strip is continuous across the full width between the posts.
         base=box(-17.32,17.32,6.07,6.95,.001,.65)
         assert base.cut(s).Volume()<.000001
@@ -217,15 +217,31 @@ def test():
         for d in [0,1.4,3.5,6]:
             free(s,[e.translate((sign*d,0,0)) for sign,e in zip((1,-1),fnuts())],k+f' front nuts from centre offset {d}')
         free(s,[cyl((sg*26.162,18.3392,0),4,5.5) for sg in [-1,1]],k+' C198 model')
-        free(s,[box(-26,26,12.61,17,0,.8)],k+' reference filters')
+        # Preserve the D1.7 assumed filter zone as a flagged compatibility check.
+        # The full-depth rear posts use 0.99 mm inside that conservative zone.
+        band=box(-26,26,12.61,17,0,.8)
+        hit=s.intersect(band)
+        assert hit.Volume()>0 and all(abs(v.Center().x)>FILL_EDGE for v in hit.Solids())
+        records[k+'_legacy_filter_zone']={'overlap_mm3':round(hit.Volume(),5),
+            'overlap_depth_mm':round(hit.BoundingBox().ylen,5),
+            'action':'Verify 1 mm of free board behind BOTH mounting feet. Legacy band is an assumed keep-out, not a measured component.'}
+        free(s,[box(-FILL_EDGE,FILL_EDGE,12.61,17,0,.8)],k+' reference filters between mounting feet')
         if k=='01':
             for d in [0,1.4,3.5,5.0,6.5]:
                 free(s,[e.translate((0,d,0)) for e in bnut()],k+f' rear nuts entering with offset {d}')
             free(s,[cyl((x,B,-2.1),3,12) for x in (-A,A)],k+' M3 x 12 board screw')
         else:
-            free(s,[cyl((x,B,-.1),3.99,6.99) for x in (-A,A)],k+' 4 mm insertion hole')
+            free(s,[cyl((x,B,-.1),3.99,DEPTH+.099) for x in (-A,A)],k+' 4 mm insertion hole to full pilot depth')
+            for x in (-A,A):
+                assert s.isInside((x,B,DEPTH+.001)) and not s.isInside((x,B,DEPTH-.001))
+                assert s.isInside((x,B+2.01,DEPTH-.10))
+                assert s.isInside((x,REAR-.01,1.0))
+                assert not s.isInside((x,REAR+.01,1.0))
+            records['insert_mm']=dict(pilot=PILOT,depth=DEPTH,closed_top=round(H-DEPTH,3),
+                back_wall_to_4_6_knurl=round(REAR-B-2.3,3),pocket_beyond_5_7_insert=round(DEPTH-5.7,3),
+                m3x8_empty_pilot_margin=round(DEPTH-(8-1.6-.5),3))
             free(s,[cyl((x,B,-2.1),3,8) for x in (-A,A)],k+' M3 x 8 board screw')
-        assert abs(s.BoundingBox().ymax-12.6)<.001
+        assert abs(s.BoundingBox().ymax-REAR)<.001
         cap=box(-25.0,25.0,T+.01,REAR-.01,H-.95,H-.01)
         assert abs(cap.cut(s).Volume())<1e-6, 'roof is interrupted'
     free(read('03'),bent,'tail gauge vs tails')

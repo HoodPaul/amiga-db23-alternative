@@ -7,7 +7,25 @@
     "05": 20.71796
   },
   "01_enclosed_entries": 23,
+  "01_legacy_filter_zone": {
+    "overlap_mm3": 14.93146,
+    "overlap_depth_mm": 0.99,
+    "action": "Verify 1 mm of free board behind BOTH mounting feet. Legacy band is an assumed keep-out, not a measured component."
+  },
   "02_enclosed_entries": 23,
+  "02_legacy_filter_zone": {
+    "overlap_mm3": 15.19282,
+    "overlap_depth_mm": 0.99,
+    "action": "Verify 1 mm of free board behind BOTH mounting feet. Legacy band is an assumed keep-out, not a measured component."
+  },
+  "insert_mm": {
+    "pilot": 4.0,
+    "depth": 8.9,
+    "closed_top": 3.6,
+    "back_wall_to_4_6_knurl": 1.8,
+    "pocket_beyond_5_7_insert": 3.2,
+    "m3x8_empty_pilot_margin": 3.0
+  },
   "00_enclosed_entries": 4,
   "05_enclosed_entries": 4,
   "individual_guides_mm": {
@@ -106,7 +124,7 @@
     "01 front nuts from centre offset 3.5": 0,
     "01 front nuts from centre offset 6": 0,
     "01 C198 model": 0,
-    "01 reference filters": 0,
+    "01 reference filters between mounting feet": 0,
     "01 rear nuts entering with offset 0": 0,
     "01 rear nuts entering with offset 1.4": 0,
     "01 rear nuts entering with offset 3.5": 0,
@@ -133,8 +151,8 @@
     "02 front nuts from centre offset 3.5": 0,
     "02 front nuts from centre offset 6": 0,
     "02 C198 model": 0,
-    "02 reference filters": 0,
-    "02 4 mm insertion hole": 0,
+    "02 reference filters between mounting feet": 0,
+    "02 4 mm insertion hole to full pilot depth": 0,
     "02 M3 x 8 board screw": 0,
     "tail gauge vs tails": 0,
     "00 test end vs tapered trial shell and cups": 0,

@@ -1,4 +1,4 @@
-"""Generate the optional D1.7 drill trial from a section of the actual 01 STEP."""
+"""Generate the optional D1.8 drill trial from a section of the actual 01 STEP."""
 from verify import *
 def trial():
     # Three complete lower mouths and four upper. Keep installed orientation

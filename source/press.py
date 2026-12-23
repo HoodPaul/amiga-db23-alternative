@@ -1,18 +1,18 @@
-"""DB23 D1.7 hand finishing tools J0.1. Units mm, same coordinates as D1.7.
+"""DB23 D1.8 hand finishing tools J0.2. Units mm, same coordinates as D1.8.
 Python 3.12 with CadQuery 2.8. Run python press.py in an empty directory with
-direct.py, verify.py, motion.py from the original D1.7 Source on PYTHONPATH.
-Neither the D1.7 parts nor their files are modified.
+direct.py, verify.py, motion.py from the original D1.8 Source on PYTHONPATH.
+Neither the D1.8 parts nor their files are modified.
 """
 from direct import *
 from math import atan2, asin,hypot,degrees
-ROOT=Path('DB23-D1.7-Jig-J0.1')
+ROOT=Path('DB23-D1.8-Jig-J0.2')
 TW=.84                      # slot 1.24
 FENCE=(25.80+WIDTH)/2        # seated right fence, nominal max eccentricity .0825
 TAIL=STOCK/2
 BASE=-4.60
 LEDGE=-.40
-BLOCK=13.05
-BACKEND=20.60
+BLOCK=REAR+.45
+BACKEND=20.60+EXTRA
 GAP=.82
 PEG=20.8
 DROP=2.5
@@ -86,7 +86,7 @@ def body(lower=True,sample=False):
             s=s.fuse(box(l,r,BLOCK,BACKEND,4.40,H))
     # Tails bear on a continuous flat face below the board, between the pegs.
     s=s.fuse(box(left,24.55,y,BLOCK+.20,BASE,LEDGE))
-    # A single outside fence can be biased lightly onto either D1.7 width.
+    # A single outside fence can be biased lightly onto either D1.8 width.
     rail=box(FENCE,29.15,2.05,BACKEND,0,H)
     rail=rail.chamfer(.75,None,[e for e in rail.Edges() if e.BoundingBox().zlen>12 and e.Center().y<2.1])
     s=s.fuse(rail,box(FENCE,29.15,BLOCK,BACKEND,-.3,H)).clean()

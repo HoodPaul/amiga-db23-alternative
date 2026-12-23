@@ -1,0 +1,32 @@
+{
+  "01": {
+    "rear_growth_mm": 1.0,
+    "added_mm3": 346.8525,
+    "removed_only_in_pilots_mm3": 0.0,
+    "wire_guide_change_mm3": 0
+  },
+  "02": {
+    "rear_growth_mm": 1.0,
+    "added_mm3": 382.2975,
+    "removed_only_in_pilots_mm3": 50.26548,
+    "wire_guide_change_mm3": 0
+  },
+  "05": {
+    "rear_growth_mm": 1.0,
+    "added_mm3": 144.28035,
+    "removed_only_in_pilots_mm3": 25.13274,
+    "wire_guide_change_mm3": 0
+  },
+  "00": {
+    "rear_growth_mm": 1.0,
+    "added_mm3": 126.55785,
+    "removed_only_in_pilots_mm3": 0.0,
+    "wire_guide_change_mm3": 0
+  },
+  "03": "unchanged",
+  "04": "unchanged",
+  "06": "unchanged",
+  "A2": "identical STL",
+  "B2": "identical STL",
+  "motion": "Identical D1.7 and D1.8 simulated wire paths and checks"
+}

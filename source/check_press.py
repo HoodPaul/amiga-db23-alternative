@@ -1,4 +1,4 @@
-"""Off-board fit and ideal path checks. Pass the D1.7 directory as argument."""
+"""Off-board fit and ideal path checks. Pass the D1.8 directory as argument."""
 from press import *
 from motion import pose
 from verify import wire,envelope,bnut

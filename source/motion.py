@@ -1,4 +1,4 @@
-"""DB23 D1.7. Forming check for one common profile at every X on each row.
+"""DB23 D1.8. Forming check for one common profile at every X on each row.
 Run after direct.py, verify.py and trial.py. All distances in mm.
 The STEP checks include the full rearward clearance volumes. This calculation
 independently samples constant-length bending into those clearance volumes.

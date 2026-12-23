@@ -4,11 +4,11 @@
     "size": [
       19.23,
       17.1,
-      18.55
+      19.55
     ],
     "triangles": 1164,
     "closed_connected": true,
-    "mesh_mm3": 2898.1004
+    "mesh_mm3": 3010.3822
   },
   "A2-Trial-Keeper": {
     "step_valid": true,
@@ -26,22 +26,22 @@
     "size": [
       19.23,
       17.1,
-      18.55
+      19.55
     ],
     "triangles": 644,
     "closed_connected": true,
-    "mesh_mm3": 3087.2024
+    "mesh_mm3": 3204.1211
   },
   "B1-Full-Lower": {
     "step_valid": true,
     "size": [
       53.7,
       17.1,
-      18.55
+      19.55
     ],
     "triangles": 3692,
     "closed_connected": true,
-    "mesh_mm3": 6626.7938
+    "mesh_mm3": 6919.5329
   },
   "B2-Full-Keeper": {
     "step_valid": true,
@@ -59,10 +59,10 @@
     "size": [
       53.7,
       17.1,
-      18.55
+      19.55
     ],
     "triangles": 876,
     "closed_connected": true,
-    "mesh_mm3": 7935.687
+    "mesh_mm3": 8260.2116
   }
 }

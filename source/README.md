@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Assembly guide](../docs/assembly.md) · [Check results](../validation)
 
-The D1.7 brackets and J0.1 forming tools share a single set of dimensions. The scripts use Python 3.12, CadQuery 2.8.0 and NumPy 2.5.4. To print the existing parts, use the [STL files](../print) directly.
+The D1.8 brackets and J0.2 forming tools share a single set of dimensions. The scripts use Python 3.12, CadQuery 2.8.0 and NumPy 2.5.4. To print the existing parts, use the [STL files](../print) directly.
 
 ## Run from the repository root
 
@@ -26,11 +26,11 @@ The [build script](rebuild.py) runs the generators in order with assertions enab
 
 | Generated directory under `build/` | Contents | Published parts |
 | --- | --- | --- |
-| `DB23-D1.7/CAD` | Brackets, gauges, samples and reference assembly | [Bracket STEP](../cad/bracket) |
-| `DB23-D1.7/Print` | Parts 00 to 06, oriented for printing | [Bracket STL](../print/bracket) |
-| `DB23-D1.7-Jig-J0.1/CAD` | Six forming tools | [Press STEP](../cad/press) |
-| `DB23-D1.7-Jig-J0.1/Print` | A1 to A3 and B1 to B3 | [Press STL](../print/press) |
-| `DB23-D1.7-Jig-J0.1/Trial-plate` | `DB23-J0.1-Lower-Trial.stl` | [A1 and A2 together](../print/press/A1-A2-Lower-Trial.stl) |
+| `DB23-D1.8/CAD` | Brackets, gauges, samples and reference assembly | [Bracket STEP](../cad/bracket) |
+| `DB23-D1.8/Print` | Parts 00 to 06, oriented for printing | [Bracket STL](../print/bracket) |
+| `DB23-D1.8-Jig-J0.2/CAD` | Six forming tools | [Press STEP](../cad/press) |
+| `DB23-D1.8-Jig-J0.2/Print` | A1 to A3 and B1 to B3 | [Press STL](../print/press) |
+| `DB23-D1.8-Jig-J0.2/Trial-plate` | `DB23-J0.2-Lower-Trial.stl` | [A1 and A2 together](../print/press/A1-A2-Lower-Trial.stl) |
 
 The two output roots also contain JSON reports. The combined trial plate is copied to the build root for convenience. Slicer measurements, rendered illustrations, documentation and the download archive are separate published records.
 

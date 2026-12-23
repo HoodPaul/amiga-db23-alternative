@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Illustrated PDF](Amiga-DB23-Alternative.pdf) · [Printable parts](../print) · [STEP models](../cad)
 
-The D1.7 bracket supports a solder-cup DB23 at the edge of the motherboard. The flat roof faces upwards when installed and lies on the print bed during printing. The connector is shown with the 12-contact row uppermost when installed.
+The D1.8 bracket supports a solder-cup DB23 at the edge of the motherboard. The flat roof faces upwards when installed and lies on the print bed during printing. The connector is shown with the 12-contact row uppermost when installed.
 
 ## Parts for one port
 
@@ -19,9 +19,15 @@ The D1.7 bracket supports a solder-cup DB23 at the edge of the motherboard. The 
 ### Motherboard fixings
 
 - **01 · Rear nuts.** Fit two further M3 nuts through the rear slots. Try M3 × 12 mm screws from underneath. A nut corner may project by about 0.08 mm. Leave the shallow printed steps in the screw bores intact.
-- **02 · Brass inserts.** The design assumes M3 inserts measuring Ø4.60 × 5.70 mm, blind pilots Ø4.00 × 6.90 mm and M3 × 8 mm screws. Fit the inserts from below, slightly below the board-facing surface, with the socket removed and the bracket off the board. The 0.80 mm rear wall can deflect. Check a cooled [05 test end](../print/bracket/05-Insert-test.stl) for swelling, splits and loss of clearance.
+- **02 · Brass inserts.** The design assumes M3 inserts measuring Ø4.60 × 5.70 mm, blind pilots Ø4.00 × 8.90 mm and M3 × 8 mm screws. Fit the inserts from below, slightly below the board-facing surface, with the socket removed and the bracket off the board. The nominal rear wall is 1.80 mm thick behind the insert. A flush insert leaves 3.20 mm for displaced plastic. Check a cooled [05 test end](../print/bracket/05-Insert-test.stl) for swelling, splits and loss of clearance.
 
-Confirm thread engagement, clearance to the blind stops and clearance under the motherboard. Insulate the full area under the screw heads.
+With the stated washer and board thickness, an M3 × 8 mm screw enters the insert by 5.90 mm, leaving 3.00 mm to the end of the empty pilot. Fit the insert to its normal seating depth. Allow it to cool and check the screw with a spacer representing the board and washer. Stop if the screw bottoms out before clamping. Confirm clearance beneath the motherboard. Insulate the full area under the screw heads.
+
+## Board clearance
+
+Both D1.8 brackets measure 12.95 mm from the back of the flange to the rear face. The extra 1.00 mm is shown in green below. Check both feet against nearby components, solder and pads. The printed shell gauge checks the connector only.
+
+<p align="center"><img src="images/rear-extension.png" width="65%" alt="The added material is confined to the rear face and ends of the bracket"></p>
 
 ## 1. Check the bare connector
 
@@ -62,9 +68,11 @@ Work off the board. Support the flange and end blocks. Use a narrow tool near th
 2. Turn the wire down through 90°. Keep the tail vertical as you increase both bends together, passing through 120° and 30° before reaching 145° and 55°. **Making the 145° bend alone will hit the support.**
 3. Inspect all 11 lower joints before bending the 12 upper leads. Stop if a joint moves, a divider flexes or a lead resists.
 
-### Optional J0.1 hand press
+### Optional J0.2 hand press
 
 <p align="center"><img src="images/press-set.png" width="65%" alt="Lower press in teal, removable keeper in orange and upper press in blue"></p>
+
+Use J0.2 jaws with D1.8. The J0.1 jaws would stop 1.00 mm early. Keepers A2 and B2 remain interchangeable.
 
 Use the [trial tools](../print/press) on 00 or 05 first. The [A1 and A2 plate](../print/press/A1-A2-Lower-Trial.stl) contains the same two pieces as the individual files. A3 tests the upper row. For a complete bracket use B1, B2 and B3.
 

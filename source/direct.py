@@ -1,4 +1,4 @@
-"""Amiga DB23 D1.7. Rebuild in a fresh directory with CadQuery 2.8 / Python 3.12.
+"""Amiga DB23 D1.8. Rebuild in a fresh directory with CadQuery 2.8 / Python 3.12.
 Paul of UK Computing Limited and Jon of JMC Electronics, with AI assistance through Codex.
 Flange front Y0. Board top Z0. All dimensions in mm.
 """
@@ -10,16 +10,16 @@ import struct,json,sys
 V=cq.Vector
 A=22.135; B=9.50; Z=6.25; THICK=.65; H=12.50
 T=THICK
-OUT='DB23-D1.7'
+OUT='DB23-D1.8'
 P=2.77; DY=2.84; DZ=2.84
 Y1=B-DY/2; Y2=B+DY/2; L=Z-DZ/2; U=Z+DZ/2
 ROWS=[(11,Y1,L),(12,Y2,U)]
 BODY=5.00; CUPS=8.50  # Paul measured both from back of metal flange
 TIP=T+CUPS; BACK=T+BODY+.40; WEB=THICK+CUPS+.40
-WIDTH=25.635; REAR=12.60; ROOF=1.00; SH=19.80
+WIDTH=25.635; GUIDE_REAR=12.60; EXTRA=1.00; REAR=GUIDE_REAR+EXTRA; ROOF=1.00; SH=19.80
 AF=5.80; SEAT=7.00; RECESS=2.70
 FSTART=T+2.00; FEND=T+4.65; FSTOP=T+4.85
-PILOT=4.00; DEPTH=6.90
+PILOT=4.00; DEPTH=8.90
 RIM_D=4.725; BURR_D=5.20; BURR_H=.50
 R=1.00; STOCK=.60; OD=1.80; BORE=1.20
 LOWER=L
@@ -34,7 +34,7 @@ assert CUP_CLEAR<MOUTH_W<MOUTH_H and P-MOUTH_W>=.42
 GUIDE=1.24
 G=.60
 LOW_BACK=10.22
-HIGH_BACK=REAR
+HIGH_BACK=GUIDE_REAR
 # Lower kick-back. The metal and solder end at TIP. The tangent starts
 # at WEB, with both bends entirely behind the end of the solder cup.
 ALPHA=55*pi/180
@@ -119,9 +119,9 @@ def end(insert=False):
     return e.clean()
 def scallop(x,y,r,bottom,top):
     # Semicircular seat opening towards the back so a bent wire can drop in.
-    return (cq.Workplane("XY",origin=(0,0,bottom)).moveTo(x-r,y+2.4)
+    return (cq.Workplane("XY",origin=(0,0,bottom)).moveTo(x-r,y+2.4+EXTRA)
             .lineTo(x-r,y).threePointArc((x,y-r),(x+r,y))
-            .lineTo(x+r,y+2.4).close().extrude(top-bottom).val())
+            .lineTo(x+r,y+2.4+EXTRA).close().extrude(top-bottom).val())
 
 def wire_channel(x,y,z):
     if y==Y1:
@@ -145,20 +145,22 @@ def lead_in():
     return tool.intersect(box(-MOUTH_W/2,MOUTH_W/2,-1,1,-2,2)).clean()
 
 def core(coupon=False):
-    # D1.7. The roof, wire guides and board-bearing toe are a single spine.
+    # D1.8. The roof, wire guides and board-bearing toe are a single spine.
     # No suspended bars. The setback below the upper row keeps the two
     # staggered banks of descending slots at different depths.
     # Keep the wire trajectory. Extend the material BETWEEN the leads.
     # The new outer arc descends to the pad step without shifting the board edge.
     s=(cq.Workplane('YZ',origin=(-17.95,0,0))
-        .moveTo(T,H).lineTo(REAR,H).lineTo(HIGH_BACK,L+G).lineTo(LOW_BACK,L+G)
+        .moveTo(T,H).lineTo(REAR,H).lineTo(REAR,U+G).lineTo(HIGH_BACK,U+G).lineTo(HIGH_BACK,L+G).lineTo(LOW_BACK,L+G)
         .lineTo(LOW_BACK,ROOT_Z).threePointArc((curve_y(1.60),1.60),(HEEL,PAD_H))
         .lineTo(HEEL,0).lineTo(TOE,0).lineTo(5.50,.85).lineTo(5.65,.85)
         .lineTo(BACK,1.25).lineTo(BACK,H-ROOF).lineTo(T,H-ROOF)
         .close().extrude(35.90).val())
     # Fill the stepped spaces outside the first and last upper wire channel.
     # Clearances are cut through the completed spine, including these blocks.
-    block=box(FILL_EDGE,18.10,8.5,REAR,0,L+G+.1)
+    # Extend both end posts and the flat back above the opening.
+    # All internal dividers still terminate at the original face.
+    block=box(FILL_EDGE,18.10,8.5,REAR,0,U+G+.1)
     s=s.fuse(block,block.mirror('YZ')).clean()
     s=s.fuse(box(-20.1,20.1,T,BACK,H-ROOF,H)).clean()
     pts=[(x,y,z) for n,y,z in ROWS for x in xs(n) if not coupon or x>10]
@@ -202,7 +204,7 @@ def fit_frame():
 
 def gauge():
     # Sacrificial 1.6 mm registration plate. V-notches on front edge only.
-    g=box(-WIDTH,WIDTH,T,REAR,0,1.6)
+    g=box(-WIDTH,WIDTH,T,GUIDE_REAR,0,1.6)
     g=g.fillet(1.55,[e for e in g.Edges() if e.BoundingBox().zlen>1.5])
     tools=[cyl((x,y,-1),1.35,4) for n,y,z in ROWS for x in xs(n)]
     for x in (-A,A): tools.append(cyl((x,B,-1),3.60,4))

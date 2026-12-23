@@ -2,38 +2,38 @@
   "00-Test-end": {
     "bounds_mm": [
       15.94,
-      11.95,
+      12.95,
       12.5
     ],
     "step_valid": true,
-    "solid_mm3": 1279.1613,
-    "triangles": 11184,
+    "solid_mm3": 1405.7192,
+    "triangles": 11188,
     "closed_connected": true,
-    "mesh_mm3": 1279.1992
+    "mesh_mm3": 1405.7571
   },
   "01-One-piece-rear-nuts": {
     "bounds_mm": [
       51.27,
-      11.95,
+      12.95,
       12.5
     ],
     "step_valid": true,
-    "solid_mm3": 3775.9574,
+    "solid_mm3": 4122.8099,
     "triangles": 49276,
     "closed_connected": true,
-    "mesh_mm3": 3776.0918
+    "mesh_mm3": 4122.9443
   },
   "02-One-piece-inserts": {
     "bounds_mm": [
       51.6,
-      11.95,
+      12.95,
       12.5
     ],
     "step_valid": true,
-    "solid_mm3": 3991.5401,
+    "solid_mm3": 4323.5721,
     "triangles": 49140,
     "closed_connected": true,
-    "mesh_mm3": 3991.6897
+    "mesh_mm3": 4323.735
   },
   "03-Tail-gauge": {
     "bounds_mm": [
@@ -62,14 +62,14 @@
   "05-Insert-test": {
     "bounds_mm": [
       16.105,
-      11.95,
+      12.95,
       12.5
     ],
     "step_valid": true,
-    "solid_mm3": 1386.9526,
-    "triangles": 11116,
+    "solid_mm3": 1506.1003,
+    "triangles": 11120,
     "closed_connected": true,
-    "mesh_mm3": 1386.9983
+    "mesh_mm3": 1506.1526
   },
   "06-Drill-sample": {
     "bounds_mm": [

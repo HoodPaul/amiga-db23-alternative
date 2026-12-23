@@ -8,8 +8,8 @@ import sys
 
 SOURCE = Path(__file__).resolve().parent
 BUILD = SOURCE.parent / "build"
-BRACKET = "DB23-D1.7"
-PRESS = "DB23-D1.7-Jig-J0.1"
+BRACKET = "DB23-D1.8"
+PRESS = "DB23-D1.8-Jig-J0.2"
 
 
 def run(script, *args):
