@@ -64,3 +64,10 @@ You may make the bracket, tools and connector or have them made for **personal a
 ## Attribution
 
 Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Please retain the project and any template credits when sharing these designs. Where UK Computing or JMC artwork is present, please keep it in its existing position on shared versions and printed parts. See [attribution and supplied artwork](NOTICE.md).
+
+## Related projects
+
+- [Amiga 3D prints](https://github.com/HoodPaul/amiga-3d-prints) · Find other port plates, cable mounts and drive brackets.
+- [RGBtoHDMI with Paula audio](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) · Explore an internal video-slot option for the Amiga 2000 and 3000.
+
+[Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
