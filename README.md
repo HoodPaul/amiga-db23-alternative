@@ -18,6 +18,18 @@ Build a right-angle Amiga video or external floppy connector from a solder-cup D
 
 Use a **male DB23 for video** or a **female DB23 for the external floppy drive**. Both use the same bracket design. Check the shell, pin numbering and mounting footprint against your own board before assembly.
 
+## Our build choice
+
+For future Amiga builds we’ll print the bracket in **ABS**. We prefer [bracket 02 with M3 brass heat-set inserts](print/bracket/02-One-piece-inserts.stl) for mounting to the motherboard. [Bracket 01](print/bracket/01-One-piece-rear-nuts.stl) uses M3 screws and rear-loading nuts. Both versions are designed for male or female DB23 shells.
+
+<p align="center">
+  <img src="docs/images/db23-connectors.webp" width="640" alt="Male and female DB23 connectors in black printed brackets with the separate socket fit gauge on the right">
+</p>
+
+*From left to right, the male video connector, the female external floppy connector and the socket fit gauge.*
+
+The print times and weights below use the reference PETG profile.
+
 ## Start with the socket gauge
 
 Print [04 · Socket fit gauge](print/bracket/04-Socket-fit-gauge.stl) first. It takes about seven minutes and 0.71 g of PETG on the reference profile. Slide it over the bare solder cups with the two V-notches towards the motherboard and the circular recesses towards the metal flange. The flange should sit flush by hand.
