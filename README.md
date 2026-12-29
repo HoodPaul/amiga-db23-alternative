@@ -2,6 +2,13 @@
 
 Build a right-angle Amiga video or external floppy connector from a solder-cup DB23, a one-piece printed bracket and 23 lengths of solid wire. Each wire runs directly from its solder cup to the original motherboard footprint. No adaptor PCB is required.
 
+> [!WARNING]
+> **Hobbyist project. Build and use at your own risk.**
+>
+> Developed with AI assistance under human guidance. Designs may contain errors or untested revisions. Check the bracket fit, pin numbering and all 23 connections before fitting the connector to valuable hardware.
+>
+> Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
+
 **[Download the printable STLs](https://github.com/HoodPaul/amiga-db23-alternative/raw/refs/heads/main/downloads/Amiga-DB23-Alternative-STL.zip)** · **[Illustrated assembly guide (PDF)](docs/Amiga-DB23-Alternative.pdf)** · [Parts and assembly](docs/assembly.md) · [STEP files](cad) · [Rebuild from source](source)
 
 <p align="center">
@@ -50,6 +57,10 @@ Read the [illustrated guide](docs/Amiga-DB23-Alternative.pdf) before bending. A 
 
 The D1.8 brackets and J0.2 tools have been checked in CAD and sliced for printing. The wire guides retain the D1.7 geometry printed on two different printer brands. The revised insert fit, board clearance and electrical operation still need physical confirmation. See the [check results and limitations](validation).
 
-## Credits
+## Reproduction
 
-Paul of UK Computing Limited and Jon of JMC Electronics, with AI assistance through Codex.
+You may make the bracket, tools and connector or have them made for **personal and non-commercial use only**. We charge no licence fee. Please [contact us](https://ukcomputing.co.uk/contact-us/) for permission before selling parts or connectors or making any other commercial use of the design. See the [reproduction terms](NOTICE.md#permission-to-reproduce).
+
+## Attribution
+
+Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Please retain the project and any template credits when sharing these designs. Where UK Computing or JMC artwork is present, please keep it in its existing position on shared versions and printed parts. See [attribution and supplied artwork](NOTICE.md).
